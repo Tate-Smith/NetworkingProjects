@@ -1,0 +1,6 @@
+echo "*.class
+*.jar
+out/
+.idea/
+*.iml
+.DS_Store" > .gitignore
